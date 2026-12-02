@@ -88,8 +88,21 @@ Quicklinks are here to help you **easily navigate each week's materials** for th
 
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
-| [Session 13 - Three Kinds of Memory](../07_Memory/sessions/S13_Three_Kinds_of_Memory.py) | Coming soon | Coming soon |
+| [Session 13 - Three Kinds of Memory](../07_Memory/sessions/S13_Three_Kinds_of_Memory.py) | [Recording!](https://us02web.zoom.us/rec/share/acq5H3ozFH27Tf-Zd0ky27vSLQcjbX8d19rjUvDZe7fPh6vlqFuBlTozNIr0PFwP.tFzln87qm1gCMSfV) <br> passcode: `0dqaRT?f` | [Slides](https://canva.link/c658yq1qmh1fgtq) |
 | [Session 14 - Loop Engineering](../07_Memory/sessions/S14_Loop_Engineering.py) | Coming soon | Coming soon |
+
+---
+
+## [Week 8 - Fine-Tuning](../08_Fine_Tuning/)
+
+⚖️ Replace the closed model your use case has been running on with one you fine-tuned and own — LoRA on a real model with Unsloth on a GPU or PEFT on a CPU, read the one number that separates an adapter from an accidental full fine-tune, merge and export it into something a runtime serves — then measure what voice does to the latency budget and which levers actually move it
+
+**👨‍💻 [Weekly Technical Challenge](../08_Fine_Tuning/challenge)**
+
+| 🎓 Session | ⏺️ Recording | 🖼️ Slides |
+|:-----------|:-------------|:-------------|
+| [Session 15 - LoRA Fine-Tuning](../08_Fine_Tuning/sessions/S15_LoRA_Fine_Tuning.py) | Coming soon | Coming soon |
+| [Session 16 - Voice and the Latency Budget](../08_Fine_Tuning/sessions/S16_Voice_and_the_Latency_Budget.py) | Coming soon | Coming soon |
 
 ---
 
