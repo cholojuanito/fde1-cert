@@ -114,9 +114,8 @@ Quicklinks are here to help you **easily navigate each week's materials** for th
 
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
-| [Session 17 - From Container to Cluster](../09_Infrastructure/sessions/S17_From_Container_to_Cluster.py) | [Recording](https://us02web.zoom.us/rec/share/XhNSc3eUgNdxNXOWQgyK6B1E7PKkrA-QlJhnU6N20etOG4j4qPHK55iUTsYO-p61.4JHC3Iph3Ig-YEzQ) <br>  
-Passcode: `4oj&dHYV` | [Slides](https://canva.link/p3rf2gqvmcqusaz) |
-| [Session 18 - The Ecosystem You Deploy Into](../09_Infrastructure/sessions/S18_The_Ecosystem_You_Deploy_Into.py) | Coming soon | Coming soon |
+| [Session 17 - Deployment to Production](../09_Infrastructure/sessions/S17_From_Container_to_Cluster.py) | [Recording](https://us02web.zoom.us/rec/share/XhNSc3eUgNdxNXOWQgyK6B1E7PKkrA-QlJhnU6N20etOG4j4qPHK55iUTsYO-p61.4JHC3Iph3Ig-YEzQ) <br> Passcode: `4oj&dHYV` | [Slides](https://canva.link/p3rf2gqvmcqusaz) |
+| [Session 18 - Observability and Incident Response](../09_Infrastructure/sessions/S18_The_Ecosystem_You_Deploy_Into.py) | [Recording](https://us02web.zoom.us/rec/share/Z_FN-67EyteXfxxvI7v81XsZ-5B5ZvzoW0yr04nKO_VSkdLSCg5WyuVcQZVg-7U6.6ACLEyb9otmOcQ9T) <br> Passcode: `e60+03Mr` | [Slides](https://canva.link/sh3l2havkiijvib) |
 
 ## [Week 10 - Production](../10_Production/)
 
@@ -126,7 +125,7 @@ Passcode: `4oj&dHYV` | [Slides](https://canva.link/p3rf2gqvmcqusaz) |
 
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
-| [Session 19 - Observability and Incident Response](../10_Production/sessions/S19_Observability_and_Incident_Response.py) | Coming soon | Coming soon |
+| [Session 19 - Rehearsals](../10_Production/sessions/S19_Observability_and_Incident_Response.py) | Coming soon | Coming soon |
 | [Session 20 - The Final Readout](../10_Production/sessions/S20_The_Final_Readout.md) | Coming soon | Coming soon |
 
 ---
