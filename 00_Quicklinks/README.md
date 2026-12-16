@@ -125,7 +125,7 @@ Quicklinks are here to help you **easily navigate each week's materials** for th
 
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
-| [Session 19 - Rehearsals](../10_Production/sessions/S19_Observability_and_Incident_Response.py) | Coming soon | Coming soon |
+| [Session 19 - Rehearsals](../10_Production/sessions/S19_Observability_and_Incident_Response.py) | [Recording](https://us02web.zoom.us/rec/share/-VR1CeDQdKu1VijgOfI2DvuUfPUknmoJk8UpMMwBVaFh2XPTChfaOmsu4gBPiO6Z.pj4-6XX4wh3V3cjG?startTime=1797379300000) <br> Passcode: `E856FeE#` | [Slides](https://canva.link/1c47p44scksho38) |
 | [Session 20 - The Final Readout](../10_Production/sessions/S20_The_Final_Readout.md) | Coming soon | Coming soon |
 
 ---
