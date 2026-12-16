@@ -89,7 +89,7 @@ Quicklinks are here to help you **easily navigate each week's materials** for th
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
 | [Session 13 - Three Kinds of Memory](../07_Memory/sessions/S13_Three_Kinds_of_Memory.py) | [Recording!](https://us02web.zoom.us/rec/share/acq5H3ozFH27Tf-Zd0ky27vSLQcjbX8d19rjUvDZe7fPh6vlqFuBlTozNIr0PFwP.tFzln87qm1gCMSfV) <br> passcode: `0dqaRT?f` | [Slides](https://canva.link/c658yq1qmh1fgtq) |
-| [Session 14 - Loop Engineering](../07_Memory/sessions/S14_Loop_Engineering.py) | Coming soon | Coming soon |
+| [Session 14 - Loop Engineering](../07_Memory/sessions/S14_Loop_Engineering.py) | [Recording](https://us02web.zoom.us/rec/share/oDjshKp584JBYrI8wiBBbIQ6qERMHD0NDWyYZKod3YilmO7d-G4oP_7VRxhztvoN.IjN1aPfG_dZw3wqG?startTime=1795132865000) <br> Passcode: `2Puy9Y#P` | [Slides](https://canva.link/etp44l1ken6lhc9) |
 
 ---
 
@@ -101,8 +101,32 @@ Quicklinks are here to help you **easily navigate each week's materials** for th
 
 | 🎓 Session | ⏺️ Recording | 🖼️ Slides |
 |:-----------|:-------------|:-------------|
-| [Session 15 - LoRA Fine-Tuning](../08_Fine_Tuning/sessions/S15_LoRA_Fine_Tuning.py) | Coming soon | Coming soon |
-| [Session 16 - Voice and the Latency Budget](../08_Fine_Tuning/sessions/S16_Voice_and_the_Latency_Budget.py) | Coming soon | Coming soon |
+| [Session 15 - LoRA Fine-Tuning](../08_Fine_Tuning/sessions/S15_LoRA_Fine_Tuning.py) |  [Recording!](https://us02web.zoom.us/rec/share/iB0pAgQxHvzKr_OSDz_sF0BAtoV00bbE-ybYvadQShpQu_aeJGq9qcF3jtPAr_Sw.GnHzXOGoVF76H2vU) <br> Passcode: `#E8nexP6)` | [Slides](https://canva.link/2ilwh7wzgs46dbe) |
+| [Session 16 - Voice and the Latency Budget](../08_Fine_Tuning/sessions/S16_Voice_and_the_Latency_Budget.py) | [Recording!](https://us02web.zoom.us/rec/share/FbP6OIQ7GDXKfdXJ96CdI5uPQjrGY4SpnJUBYnzeUpfgrERvUY1cwSy0lWF5kPLR.GUBU3y4qA_8GQ8vL?startTime=1796342545000) <br> Passcode: `m1&YvP+7` | [Slides](https://canva.link/0oaob5cphqvq83i) |
+
+---
+
+## [Week 9 - Infrastructure](../09_Infrastructure/)
+
+🏗️ Hand your app to the platform team with their questions already answered — Kubernetes manifests with the five lines that matter, the same thing as Terraform, the three cloud primitives under three names, a deploy pipeline and a canary check that refuses to promote on noise — then the ecosystem you deploy into: identity, secrets, data boundaries, legacy systems and model licences, ending in the thirty-question deployment checklist
+
+**👨‍💻 [Weekly Technical Challenge](../09_Infrastructure/challenge)**
+
+| 🎓 Session | ⏺️ Recording | 🖼️ Slides |
+|:-----------|:-------------|:-------------|
+| [Session 17 - Deployment to Production](../09_Infrastructure/sessions/S17_From_Container_to_Cluster.py) | [Recording](https://us02web.zoom.us/rec/share/XhNSc3eUgNdxNXOWQgyK6B1E7PKkrA-QlJhnU6N20etOG4j4qPHK55iUTsYO-p61.4JHC3Iph3Ig-YEzQ) <br> Passcode: `4oj&dHYV` | [Slides](https://canva.link/p3rf2gqvmcqusaz) |
+| [Session 18 - Observability and Incident Response](../09_Infrastructure/sessions/S18_The_Ecosystem_You_Deploy_Into.py) | [Recording](https://us02web.zoom.us/rec/share/Z_FN-67EyteXfxxvI7v81XsZ-5B5ZvzoW0yr04nKO_VSkdLSCg5WyuVcQZVg-7U6.6ACLEyb9otmOcQ9T) <br> Passcode: `e60+03Mr` | [Slides](https://canva.link/sh3l2havkiijvib) |
+
+## [Week 10 - Production](../10_Production/)
+
+🏭 Keep the AI running once people depend on it, and tell the people who helped what came of it — trace every model call with Arize Phoenix, catch the quality drop that throws no error and that speed, cost and error rate all miss, load-test your endpoint and read the two curves, run the first five minutes of an incident and decide what traces may keep — then the final readout: who reads it, what goes on page one, scoping and pricing, and the mistakes that get reports ignored
+
+**👨‍💻 [Weekly Technical Challenge](../10_Production/challenge)**
+
+| 🎓 Session | ⏺️ Recording | 🖼️ Slides |
+|:-----------|:-------------|:-------------|
+| [Session 19 - Rehearsals](../10_Production/sessions/S19_Observability_and_Incident_Response.py) | [Recording](https://us02web.zoom.us/rec/share/-VR1CeDQdKu1VijgOfI2DvuUfPUknmoJk8UpMMwBVaFh2XPTChfaOmsu4gBPiO6Z.pj4-6XX4wh3V3cjG?startTime=1797379300000) <br> Passcode: `E856FeE#` | [Slides](https://canva.link/1c47p44scksho38) |
+| [Session 20 - The Final Readout](../10_Production/sessions/S20_The_Final_Readout.md) | Coming soon | Coming soon |
 
 ---
 
